@@ -1,0 +1,26 @@
+Classroom Allocation System assessment prompt:
+
+Develop a complete, fully functional Classroom Allocation System for an AI-Assisted Software Engineering Assessment.
+
+Technology: Python, Streamlit, SQLite, Pandas.
+Database filename must be exactly classrooms.db.
+
+Implement:
+- Add allocations with Faculty Name, Room Number, Subject, Time Slot
+- View all records in a structured table
+- Edit and delete records
+- Search and filter by faculty, room number, subject, time slot, and status
+- Status tracking: Allocated and Released
+- Dashboard metrics for total, allocated, and released records
+- Room and faculty overlap prevention
+- Released records must not block new bookings
+- Conflict checks on add and edit
+- Mandatory-field validation and clear messages
+- Modern Streamlit dashboard, sidebar navigation, metric cards, tables, and charts
+- Automatic database/table creation and permanent storage
+- Parameterized SQL
+- Database error handling
+- Complete deliverables: app.py, database.py, classrooms.db, requirements.txt, README.md, prompts_used.txt, screenshots folder
+- Installation and run instructions
+- CRUD and conflict-prevention testing
+
